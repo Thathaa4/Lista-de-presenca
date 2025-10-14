@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="utf-8" />
+     <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Lista de Presença</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <main class="container">
+        <h2>Gerador de Lista de Presença📋</h2>
+    <div class="controls">
+        <input id="nome" type="text" placeholder="Nome do aluno" /> <br>
+        <button id="adicionar" onclick="adicionarAluno()">➕Adicionar Aluno</button>
+        <button id="gerar" onclick="gerarLista()">📝Gerar Lista de Chamada</button>
+    </div>
+
+    <div id="msg" aria-live="polite"></div>
+
+    <ul id="lista"></ul>
+
+  </main>
+  <script src="script.js"></script>
+
+</body>
+</html>
